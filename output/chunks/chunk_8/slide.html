@@ -1,0 +1,102 @@
+<style>
+.chunk8-deps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sp-md);
+  margin-top: var(--sp-xl);
+}
+
+.chunk8-item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-md);
+  padding: var(--sp-lg);
+  background: var(--g-glass);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+}
+
+.chunk8-icon {
+  font-size: 1.8em;
+  color: var(--c-accent-primary);
+  flex-shrink: 0;
+}
+
+.chunk8-content h4 {
+  margin: 0 0 var(--sp-xs) 0;
+  font-size: 0.95em;
+  color: var(--c-text-primary);
+  font-weight: 600;
+}
+
+.chunk8-content p {
+  margin: 0;
+  font-size: 0.8em;
+  color: var(--c-text-tertiary);
+  line-height: 1.5;
+}
+
+.chunk8-code {
+  margin-top: var(--sp-xl);
+  padding: var(--sp-md) var(--sp-lg);
+  background: rgba(0,0,0,0.4);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-md);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75em;
+  color: var(--c-text-secondary);
+}
+</style>
+
+<section data-background-color="#0f0f1e">
+  <div class="slide-header-minimal">
+    <h2>依赖要求</h2>
+  </div>
+  <div class="slide-content">
+    <div class="chunk8-deps">
+      <div class="chunk8-item">
+        <div class="chunk8-icon">&#9084;</div>
+        <div class="chunk8-content">
+          <h4>Node.js</h4>
+          <p>运行脚本环境</p>
+        </div>
+      </div>
+      
+      <div class="chunk8-item">
+        <div class="chunk8-icon">&#127911;</div>
+        <div class="chunk8-content">
+          <h4>Edge TTS</h4>
+          <p><code style="background:rgba(255,255,255,0.1);padding:2px 6px;border-radius:3px;">pip install edge-tts</code></p>
+        </div>
+      </div>
+      
+      <div class="chunk8-item">
+        <div class="chunk8-icon">&#127909;</div>
+        <div class="chunk8-content">
+          <h4>FFmpeg / FFprobe</h4>
+          <p>音频拼接、音视频合成</p>
+        </div>
+      </div>
+      
+      <div class="chunk8-item">
+        <div class="chunk8-icon">&#128435;</div>
+        <div class="chunk8-content">
+          <h4>Playwright</h4>
+          <p><code style="background:rgba(255,255,255,0.1);padding:2px 6px;border-radius:3px;">npm install playwright</code></p>
+        </div>
+      </div>
+      
+      <div class="chunk8-item">
+        <div class="chunk8-icon">&#128187;</div>
+        <div class="chunk8-content">
+          <h4>Chrome/Chromium</h4>
+          <p>浏览器引擎</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="chunk8-code">
+所有依赖安装完成后，即可开始使用 t2v 生成视频
+    </div>
+  </div>
+</section>

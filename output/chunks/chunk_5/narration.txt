@@ -1,0 +1,17 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+阶段三：组装（脚本完成）
+
+脚本：assemble.js
+node templates/assemble.js output [title]
+
+功能：
+1. 扫描 output/chunks/ 下所有 chunk_N 目录
+2. 用 FFmpeg 将所有分块音频拼接为 narration.mp3
+3. 根据每块音频时长自动计算累积时间戳
+4. 读取所有 slide.html，组装为 presentation.html
+5. 在 HTML 中嵌入 window.slideTimestamps 供录制使用
+
+时间戳自动计算原理：
+chunk_0 duration: 8.5s  → slide 0: start=0,    end=8.5
+chunk_1 duration: 15.2s → slide 1: start=8.5,  end=23.7
+chunk_2 duration: 20.1s → slide 2: start=23.7, end=43.8

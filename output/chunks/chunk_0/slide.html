@@ -1,0 +1,42 @@
+<style>
+.chunk0-cover {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  height: 100% !important;
+}
+
+.chunk0-cover h1 {
+  font-size: 3.2em;
+  font-weight: 900;
+  margin-bottom: var(--sp-lg);
+}
+
+.chunk0-cover .subtitle {
+  font-size: 1.4em;
+  color: var(--c-text-secondary);
+  margin-bottom: var(--sp-2xl);
+}
+
+.chunk0-cover .meta {
+  font-size: 0.85em;
+  color: var(--c-text-tertiary);
+  letter-spacing: 0.08em;
+}
+
+/* 关键修复：Reveal.js 不支持 data-background-gradient，直接在 CSS 中应用暖色渐变到背景层 */
+.reveal .backgrounds .slide-background.chunk0-cover {
+  background: linear-gradient(135deg, #ea580c 0%, #dc2626 40%, #b91c1c 100%) !important;
+}
+</style>
+
+<section class="chunk0-cover" data-background-color="#0f0a14">
+  
+  <div class="cover-content">
+    <div class="slide-tag">INTRODUCTION</div>
+    <h1 class="text-gradient">t2v</h1>
+    <p class="subtitle">Text to Video · 分块式视频生成引擎</p>
+    <p class="meta">by AI Creator &middot; 2026</p>
+  </div>
+</section>

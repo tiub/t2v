@@ -1,0 +1,8 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+运行 t2v 需要以下依赖：
+
+Node.js — 运行脚本
+Edge TTS (edge-tts) — 语音合成，需通过 pip install edge-tts 安装
+FFmpeg / FFprobe — 音频拼接、音视频合成
+Playwright — 浏览器录屏，需通过 npm install playwright 安装
+Chrome/Chromium — 浏览器引擎

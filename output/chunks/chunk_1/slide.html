@@ -1,0 +1,87 @@
+<style>
+.chunk1-diagram {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-lg);
+  margin-top: var(--sp-xl);
+}
+
+.chunk1-flow-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-sm);
+}
+
+.chunk1-node {
+  background: var(--g-glass);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-md);
+  padding: var(--sp-md) var(--sp-lg);
+  text-align: center;
+  min-width: 100px;
+  color: var(--c-text-primary);
+  font-weight: 600;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.03);
+}
+
+.chunk1-node.accent {
+  background: var(--g-surface);
+  border-color: var(--c-border-accent);
+  box-shadow: var(--shadow-glow);
+}
+
+.chunk1-arrow {
+  color: var(--c-accent-primary);
+  font-size: 1.2em;
+  opacity: 0.6;
+}
+
+.chunk1-compare {
+  margin-top: var(--sp-xl);
+  padding: var(--sp-lg);
+  background: var(--g-glass);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--c-border);
+}
+</style>
+
+<section data-background-color="#0f0f1e">
+  <div class="slide-header-minimal">
+    <h2>核心架构</h2>
+  </div>
+  <div class="slide-content">
+    <div class="chunk1-diagram">
+      <div class="chunk1-flow-row">
+        <div class="chunk1-node">用户内容</div>
+        <div class="chunk1-arrow">&rarr;</div>
+        <div class="chunk1-node accent">分块</div>
+        <div class="chunk1-arrow">&rarr;</div>
+        <div class="chunk1-node">每块独立处理</div>
+        <div class="chunk1-arrow">&rarr;</div>
+        <div class="chunk1-node">组装</div>
+        <div class="chunk1-arrow">&rarr;</div>
+        <div class="chunk1-node">录制</div>
+      </div>
+      
+      <div class="chunk1-flow-row" style="margin-top:var(--sp-md);">
+        <div class="chunk1-node" style="min-width:140px;">
+          <h5 style="margin:0 0 4px 0;color:var(--c-accent-primary);font-size:0.85em;">口播稿</h5>
+        </div>
+        <div class="chunk1-node" style="min-width:140px;">
+          <h5 style="margin:0 0 4px 0;color:var(--c-accent-secondary);font-size:0.85em;">音频 (Edge TTS)</h5>
+        </div>
+        <div class="chunk1-node" style="min-width:140px;">
+          <h5 style="margin:0 0 4px 0;color:var(--c-accent-tertiary);font-size:0.85em;">PPT 页 (HTML)</h5>
+        </div>
+      </div>
+    </div>
+    
+    <div class="chunk1-compare">
+      <div class="feature-list">
+        <li><strong>旧方案：</strong>整体写稿 &rarr; 整体音频 &rarr; 匹配时间戳 &rarr; 整体 PPT</li>
+        <li><strong>新方案：</strong>分块处理，每块独立生成音频和 PPT，时间戳由音频时长自动计算</li>
+      </div>
+    </div>
+  </div>
+</section>

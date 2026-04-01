@@ -1,0 +1,100 @@
+<style>
+.chunk2-principles {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sp-md);
+  margin-top: var(--sp-lg);
+}
+
+.chunk2-card {
+  background: var(--g-glass);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+.chunk2-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--g-accent);
+}
+
+.chunk2-num {
+  font-family: var(--font-en);
+  font-size: 2em;
+  font-weight: 800;
+  color: var(--c-accent-primary);
+  opacity: 0.3;
+  position: absolute;
+  top: var(--sp-sm);
+  right: var(--sp-md);
+}
+
+.chunk2-card h4 {
+  margin: 0 0 var(--sp-sm) 0;
+  font-size: 1em;
+  color: var(--c-text-primary);
+  font-weight: 600;
+}
+
+.chunk2-card p {
+  margin: 0;
+  font-size: 0.85em;
+  color: var(--c-text-secondary);
+  line-height: 1.6;
+}
+
+.chunk2-suggestions {
+  margin-top: var(--sp-xl);
+  padding: var(--sp-lg);
+  background: var(--g-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--c-border-accent);
+}
+</style>
+
+<section data-background-color="#0f0f1e">
+  <div class="slide-header-minimal">
+    <h2>分块原则</h2>
+  </div>
+  <div class="slide-content">
+    <div class="chunk2-principles">
+      <div class="chunk2-card">
+        <span class="chunk2-num">01</span>
+        <h4>每块一个核心概念</h4>
+        <p>不要混合多个主题，保持焦点单一</p>
+      </div>
+      <div class="chunk2-card">
+        <span class="chunk2-num">02</span>
+        <h4>逻辑完整</h4>
+        <p>每块能独立表达一个完整意思</p>
+      </div>
+      <div class="chunk2-card">
+        <span class="chunk2-num">03</span>
+        <h4>时长控制</h4>
+        <p>每块对应 10-30 秒的口播（约 50-150 字口播稿）</p>
+      </div>
+      <div class="chunk2-card">
+        <span class="chunk2-num">04</span>
+        <h4>结构清晰</h4>
+        <p>按「开场 &rarr; 背景/痛点 &rarr; 核心内容 &rarr; 总结」组织</p>
+      </div>
+    </div>
+    
+    <div class="chunk2-suggestions">
+      <div class="slide-tag" style="margin-bottom:var(--sp-md);">分块建议</div>
+      <div class="feature-list">
+        <li><strong>封面/开场：</strong>3-8 秒，20-50 字</li>
+        <li><strong>背景/痛点：</strong>10-20 秒，60-120 字</li>
+        <li><strong>核心内容：</strong>15-25 秒，80-150 字</li>
+        <li><strong>总结/结尾：</strong>5-10 秒，30-60 字</li>
+      </div>
+    </div>
+  </div>
+</section>

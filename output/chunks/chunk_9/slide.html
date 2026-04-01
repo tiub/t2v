@@ -1,0 +1,58 @@
+<style>
+.chunk9-end h2 {
+  font-size: 2.8em;
+  font-weight: 800;
+  margin-bottom: var(--sp-lg);
+  background: linear-gradient(135deg, #fff 0%, rgba(255,255,255,0.7) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.chunk9-message {
+  font-size: 1.2em;
+  color: var(--c-text-secondary);
+  line-height: 1.8;
+  max-width: 700px;
+  margin: var(--sp-xl) auto;
+}
+
+.chunk9-cta {
+  margin-top: var(--sp-2xl);
+  padding: var(--sp-xl) var(--sp-2xl);
+  background: var(--g-surface);
+  border: 2px solid var(--c-border-accent);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.chunk9-cta p {
+  font-size: 1.1em;
+  color: var(--c-text-primary);
+  margin: 0;
+  font-weight: 600;
+}
+
+/* 关键修复：Reveal.js 不支持 data-background-gradient，直接在 CSS 中应用暖色渐变到背景层 */
+.reveal .backgrounds .slide-background.chunk9-end {
+  background: linear-gradient(135deg, #ea580c 0%, #dc2626 40%, #b91c1c 100%) !important;
+}
+</style>
+
+<section class="center chunk9-end" data-background-color="#0f0f1e">
+  <div class="end-content">
+    <h2>开始创作吧</h2>
+    
+    <div class="chunk9-message">
+      t2v 让视频制作变得简单高效。<br>
+      不再需要专业的视频制作技能，<br>
+      不再需要花费大量时间，<br>
+      你只需要专注于内容本身，<br>
+      剩下的交给 AI。
+    </div>
+    
+    <div class="chunk9-cta">
+      <p>准备好体验分块式视频生成的魅力了吗？</p>
+    </div>
+  </div>
+</section>

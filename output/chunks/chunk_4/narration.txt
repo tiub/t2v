@@ -1,0 +1,15 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+阶段二：逐块处理（AI + 脚本 交替完成）
+
+对每个分块，依次完成三个步骤：
+
+步骤 2.1：编写口播稿（AI 完成）
+  → 保存到 output/chunks/chunk_N/narration.txt
+
+步骤 2.2：生成音频（脚本完成）
+  → node generate-chunk-audio.js
+  → 输出 audio.mp3 和 audio.vtt
+
+步骤 2.3：设计幻灯片页（AI 完成）
+  → 创建 output/chunks/chunk_N/slide.html
+  → 仅包含一个 <section> 元素

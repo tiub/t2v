@@ -1,0 +1,88 @@
+<style>
+.chunk4-workflow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-md);
+  margin-top: var(--sp-xl);
+}
+
+.chunk4-card {
+  background: var(--g-glass);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-lg);
+  text-align: center;
+  position: relative;
+  color: var(--c-text-primary);
+}
+
+.chunk4-card.accent {
+  background: var(--g-surface);
+  border-color: var(--c-border-accent);
+  box-shadow: var(--shadow-glow);
+}
+
+.chunk4-icon {
+  font-size: 2em;
+  margin-bottom: var(--sp-md);
+  color: var(--c-accent-primary);
+}
+
+.chunk4-card h4 {
+  margin: 0 0 var(--sp-sm) 0;
+  font-size: 0.95em;
+  color: var(--c-text-primary);
+  font-weight: 600;
+}
+
+.chunk4-card p {
+  margin: 0;
+  font-size: 0.8em;
+  color: var(--c-text-secondary);
+  line-height: 1.5;
+}
+
+.chunk4-arrow {
+  position: absolute;
+  right: -12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2em;
+  color: var(--c-accent-primary);
+  opacity: 0.5;
+  z-index: 10;
+}
+</style>
+
+<section data-background-color="#0f0f1e" class="bg-dots">
+  <div class="slide-header-minimal">
+    <h2>工作流程 &middot; 逐块处理</h2>
+  </div>
+  <div class="slide-content">
+    <div class="chunk4-workflow">
+      <div class="chunk4-card accent">
+        <div class="chunk4-icon">&#9998;</div>
+        <h4>步骤 2.1<br>编写口播稿</h4>
+        <p>AI 完成，保存到 narration.txt</p>
+      </div>
+      <span class="chunk4-arrow">&rarr;</span>
+      
+      <div class="chunk4-card">
+        <div class="chunk4-icon">&#9835;</div>
+        <h4>步骤 2.2<br>生成音频</h4>
+        <p>脚本执行 edge-tts，输出 audio.mp3 + audio.vtt</p>
+      </div>
+      <span class="chunk4-arrow">&rarr;</span>
+      
+      <div class="chunk4-card">
+        <div class="chunk4-icon">&#9638;</div>
+        <h4>步骤 2.3<br>设计幻灯片</h4>
+        <p>创建 slide.html，仅包含一个 &lt;section&gt;</p>
+      </div>
+    </div>
+    
+    <div class="highlight-box" style="margin-top:var(--sp-xl);">
+      <strong>交替完成：</strong>AI + 脚本 协同工作，每个分块独立处理，质量可控
+    </div>
+  </div>
+</section>

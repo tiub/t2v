@@ -1,0 +1,101 @@
+<style>
+.chunk5-timeline {
+  position: relative;
+  padding-left: 40px;
+  margin-top: var(--sp-xl);
+}
+
+.chunk5-timeline::before {
+  content: '';
+  position: absolute;
+  left: 15px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(to bottom, var(--c-accent-primary), var(--c-accent-secondary));
+  opacity: 0.4;
+}
+
+.chunk5-event {
+  position: relative;
+  padding: var(--sp-md) 0 var(--sp-md) var(--sp-xl);
+}
+
+.chunk5-event::before {
+  content: '';
+  position: absolute;
+  left: -28px;
+  top: 8px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--c-accent-primary);
+  border: 3px solid var(--c-bg-primary);
+}
+
+.chunk5-event h4 {
+  margin: 0 0 var(--sp-xs) 0;
+  font-size: 0.95em;
+  color: var(--c-text-primary);
+  font-weight: 600;
+}
+
+.chunk5-event p {
+  margin: 0;
+  font-size: 0.85em;
+  color: var(--c-text-secondary);
+  line-height: 1.6;
+}
+
+.chunk5-formula {
+  margin-top: var(--sp-xl);
+  padding: var(--sp-lg);
+  background: rgba(0,0,0,0.4);
+  border: 1px solid var(--c-border-accent);
+  border-radius: var(--radius-md);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75em;
+  color: var(--c-text-tertiary);
+}
+</style>
+
+<section data-background-color="#0f0f1e">
+  <div class="slide-header-minimal">
+    <h2>工作流程 &middot; 自动组装</h2>
+  </div>
+  <div class="slide-content">
+    <p style="font-size:0.9em;color:var(--c-text-secondary);margin-bottom:var(--sp-lg);">
+      脚本：<code style="background:rgba(255,255,255,0.1);padding:4px 8px;border-radius:4px;">assemble.js</code>
+    </p>
+    
+    <div class="chunk5-timeline">
+      <div class="chunk5-event">
+        <h4>扫描所有分块目录</h4>
+        <p>读取 output/chunks/ 下所有 chunk_N 目录</p>
+      </div>
+      <div class="chunk5-event">
+        <h4>FFmpeg 拼接音频</h4>
+        <p>将所有分块 audio.mp3 拼接为 narration.mp3</p>
+      </div>
+      <div class="chunk5-event">
+        <h4>自动计算累积时间戳</h4>
+        <p>根据每块音频时长计算 slide 切换时间点</p>
+      </div>
+      <div class="chunk5-event">
+        <h4>组装幻灯片 HTML</h4>
+        <p>读取所有 slide.html，组装为 presentation.html</p>
+      </div>
+      <div class="chunk5-event">
+        <h4>嵌入时间戳数据</h4>
+        <p>在 HTML 中嵌入 window.slideTimestamps 供录制使用</p>
+      </div>
+    </div>
+    
+    <div class="chunk5-formula">
+<strong>时间戳自动计算原理：</strong><br>
+chunk_0 duration: 8.5s  &rarr; slide 0: start=0,    end=8.5<br>
+chunk_1 duration: 15.2s &rarr; slide 1: start=8.5,  end=23.7<br>
+chunk_2 duration: 20.1s &rarr; slide 2: start=23.7, end=43.8
+    </div>
+  </div>
+</section>

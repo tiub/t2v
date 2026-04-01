@@ -1,0 +1,17 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+阶段四：视频录制（脚本完成）
+
+脚本：record-video.js
+node templates/record-video.js output/audio/narration.mp3 output/slides/presentation.html output
+
+功能：
+1. 使用 Playwright 打开演示文稿 HTML
+2. 根据嵌入的时间戳自动切换幻灯片并录屏
+3. 用 FFmpeg 将录屏和音频合成为最终视频
+
+输出：output/final.mp4
+
+视频规格：
+- 分辨率：1920x1080 (1080p)
+- 视频编码：H.264，CRF 16（高质量）
+- 音频编码：AAC，256kbps

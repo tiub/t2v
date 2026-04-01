@@ -1,0 +1,22 @@
+{
+  "name": "t2v",
+  "version": "1.0.0",
+  "description": "Text to Video - chunk-based video generation with per-chunk audio and slides",
+  "main": "templates/assemble.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "video",
+    "text-to-video",
+    "tts",
+    "slides",
+    "ai",
+    "reveal.js"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}

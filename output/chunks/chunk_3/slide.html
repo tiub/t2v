@@ -1,0 +1,104 @@
+<style>
+.chunk3-steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-md);
+  margin-top: var(--sp-xl);
+}
+
+.chunk3-step {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-lg);
+  padding: var(--sp-lg);
+  background: var(--g-glass);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  position: relative;
+}
+
+.chunk3-step::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--g-accent);
+  border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+}
+
+.chunk3-step-num {
+  font-family: var(--font-en);
+  font-size: 1.2em;
+  font-weight: 800;
+  color: var(--c-accent-primary);
+  min-width: 32px;
+}
+
+.chunk3-step-content h4 {
+  margin: 0 0 var(--sp-xs) 0;
+  font-size: 1em;
+  color: var(--c-text-primary);
+  font-weight: 600;
+}
+
+.chunk3-step-content p {
+  margin: 0;
+  font-size: 0.9em;
+  color: var(--c-text-secondary);
+  line-height: 1.6;
+}
+
+.chunk3-dirs {
+  margin-top: var(--sp-xl);
+  padding: var(--sp-lg);
+  background: rgba(0,0,0,0.3);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-md);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75em;
+  color: var(--c-text-tertiary);
+}
+</style>
+
+<section data-background-color="#0f0f1e">
+  <div class="slide-header-minimal">
+    <h2>工作流程 &middot; 内容分块</h2>
+  </div>
+  <div class="slide-content">
+    <div class="chunk3-steps">
+      <div class="chunk3-step">
+        <span class="chunk3-step-num">IN</span>
+        <div class="chunk3-step-content">
+          <h4>输入内容</h4>
+          <p>用户提供的文本内容、主题、资料或大纲</p>
+        </div>
+      </div>
+      
+      <div class="chunk3-step">
+        <span class="chunk3-step-num">AI</span>
+        <div class="chunk3-step-content">
+          <h4>AI 分析与分块</h4>
+          <p>按逻辑结构拆分为 N 个内容分块，每块对应视频的一个段落/页面</p>
+        </div>
+      </div>
+      
+      <div class="chunk3-step">
+        <span class="chunk3-step-num">OUT</span>
+        <div class="chunk3-step-content">
+          <h4>输出目录结构</h4>
+          <p>为每个分块创建独立目录</p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="chunk3-dirs">
+output/chunks/<br>
+├── chunk_0/ &nbsp; # 第 1 块<br>
+├── chunk_1/ &nbsp; # 第 2 块<br>
+├── chunk_2/ &nbsp; # 第 3 块<br>
+└── ...
+    </div>
+  </div>
+</section>

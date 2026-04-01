@@ -1,0 +1,122 @@
+<style>
+.chunk6-recorder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-xl);
+  margin-top: var(--sp-xl);
+}
+
+.chunk6-screen {
+  width: 280px;
+  height: 180px;
+  background: var(--g-surface);
+  border: 2px solid var(--c-border-accent);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.chunk6-screen::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(245,158,11,0.1) 0%, transparent 70%);
+  animation: chunk6Pulse 3s ease-in-out infinite;
+}
+
+@keyframes chunk6Pulse {
+  0%, 100% { transform: scale(1); opacity: 0.5; }
+  50% { transform: scale(1.1); opacity: 0.8; }
+}
+
+.chunk6-icon {
+  font-size: 3em;
+  color: var(--c-accent-primary);
+  z-index: 10;
+}
+
+.chunk6-arrow {
+  font-size: 2em;
+  color: var(--c-accent-primary);
+  opacity: 0.6;
+}
+
+.chunk6-specs {
+  margin-top: var(--sp-xl);
+  padding: var(--sp-lg);
+  background: var(--g-glass);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+}
+
+.chunk6-spec-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-md);
+  margin-top: var(--sp-md);
+}
+
+.chunk6-spec {
+  text-align: center;
+  padding: var(--sp-md);
+}
+
+.chunk6-spec-value {
+  font-family: var(--font-en);
+  font-size: 1.2em;
+  font-weight: 700;
+  color: var(--c-accent-primary);
+  margin-bottom: var(--sp-xs);
+}
+
+.chunk6-spec-label {
+  font-size: 0.75em;
+  color: var(--c-text-tertiary);
+}
+</style>
+
+<section data-background-color="#0f0f1e">
+  <div class="slide-header-minimal">
+    <h2>工作流程 &middot; 视频录制</h2>
+  </div>
+  <div class="slide-content">
+    <p style="font-size:0.9em;color:var(--c-text-secondary);margin-bottom:var(--sp-lg);">
+      脚本：<code style="background:rgba(255,255,255,0.1);padding:4px 8px;border-radius:4px;">record-video.js</code>
+    </p>
+    
+    <div class="chunk6-recorder">
+      <div class="chunk6-screen">
+        <div class="chunk6-icon">&#9654;</div>
+      </div>
+      <span class="chunk6-arrow">&rarr;</span>
+      <div class="chunk6-screen">
+        <div class="chunk6-icon">&#127909;</div>
+      </div>
+    </div>
+    
+    <div class="chunk6-specs">
+      <div class="slide-tag" style="margin-bottom:var(--sp-md);">输出规格</div>
+      <div class="chunk6-spec-grid">
+        <div class="chunk6-spec">
+          <div class="chunk6-spec-value">1920&times;1080</div>
+          <div class="chunk6-spec-label">分辨率 (1080p)</div>
+        </div>
+        <div class="chunk6-spec">
+          <div class="chunk6-spec-value">H.264</div>
+          <div class="chunk6-spec-label">视频编码 CRF 16</div>
+        </div>
+        <div class="chunk6-spec">
+          <div class="chunk6-spec-value">AAC 256k</div>
+          <div class="chunk6-spec-label">音频编码</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

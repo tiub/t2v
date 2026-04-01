@@ -1,0 +1,92 @@
+<style>
+.chunk7-advantages {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sp-lg);
+  margin-top: var(--sp-xl);
+}
+
+.chunk7-card {
+  background: var(--g-glass);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-xl);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.chunk7-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--g-accent);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.chunk7-card:hover::before {
+  transform: scaleX(1);
+}
+
+.chunk7-card:hover {
+  border-color: var(--c-border-accent);
+  box-shadow: var(--shadow-glow);
+}
+
+.chunk7-icon {
+  font-size: 2.5em;
+  color: var(--c-accent-primary);
+  margin-bottom: var(--sp-md);
+}
+
+.chunk7-card h4 {
+  margin: 0 0 var(--sp-sm) 0;
+  font-size: 1.1em;
+  color: var(--c-text-primary);
+  font-weight: 700;
+}
+
+.chunk7-card p {
+  margin: 0;
+  font-size: 0.9em;
+  color: var(--c-text-secondary);
+  line-height: 1.6;
+}
+</style>
+
+<section data-background-color="#0f0f1e" class="bg-dots">
+  <div class="slide-header-minimal">
+    <h2>核心优势</h2>
+  </div>
+  <div class="slide-content">
+    <div class="chunk7-advantages">
+      <div class="chunk7-card">
+        <div class="chunk7-icon">&#10004;</div>
+        <h4>质量可控</h4>
+        <p>每块独立生成，质量不好可以单独重做</p>
+      </div>
+      
+      <div class="chunk7-card">
+        <div class="chunk7-icon">&#9201;</div>
+        <h4>时间戳自动化</h4>
+        <p>无需手动匹配 VTT，时间戳由音频时长自动计算</p>
+      </div>
+      
+      <div class="chunk7-card">
+        <div class="chunk7-icon">&#128260;</div>
+        <h4>模块热替换</h4>
+        <p>改一块不动其他，重新生成单块后重新组装即可</p>
+      </div>
+      
+      <div class="chunk7-card">
+        <div class="chunk7-icon">&#9203;</div>
+        <h4>并行友好</h4>
+        <p>多个分块的口播稿可以一次性写好</p>
+      </div>
+    </div>
+  </div>
+</section>
